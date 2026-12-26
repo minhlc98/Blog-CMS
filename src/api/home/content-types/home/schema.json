@@ -49,6 +49,14 @@
         "valentine",
         "christmas"
       ]
+    },
+    "loveDate": {
+      "type": "date",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
     }
   }
 }
