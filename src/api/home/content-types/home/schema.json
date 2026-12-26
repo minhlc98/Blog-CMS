@@ -35,6 +35,20 @@
         "images",
         "videos"
       ]
+    },
+    "season": {
+      "type": "enumeration",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "enum": [
+        "default",
+        "lunar_new_year",
+        "valentine",
+        "christmas"
+      ]
     }
   }
 }
